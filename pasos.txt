@@ -1,0 +1,53 @@
+nest new car-dealership
+ yarn start:dev
+
+ nest --help
+ nest -h
+
+crear modulo
+ nest g mo cars
+
+crear controlador
+ nest g co cars
+
+Quitar prettier
+yarn remove prettier
+
+crear servicio
+nest g s cars --no-spec
+
+crear interfaces
+    car.interface.ts
+
+agregar uuid 
+    yarn add uuid
+
+crear DTO
+    create-car.dto.ts
+
+yarn add class-validator class-transformer
+
+agregar en main para validar a nivel global
+app.useGlobalPipes(
+    new ValidationPipe({
+      whitelist: true, // solo deja la data que se esta esperando
+      forbidNonWhitelisted: true // idica que no puede mandar otras propiedades
+    })
+  )
+
+
+Brands
+nest g res brands --no-spec
+    REST API
+    y
+
+Seed
+nest g res seed --no-spec
+    REST API
+    y
+        borrar dto
+        borrar entitie
+
+Generar build
+    yarn build
+    yarn start:prod
